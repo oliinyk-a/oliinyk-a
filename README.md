@@ -14,9 +14,6 @@
 ### 👋 About Me
 
 - **🇬🇧 EN:** I'm **Andrii**, a 19-year-old student developer based in Germany. Growing into a **Fullstack Engineer** with a strong interest in **Healthcare IT** — medical software, **DICOM / PACS**, clinical IT support, and networking.
-- **🇩🇪 DE:** Ich bin **Andrii** (19), Student und angehender Entwickler in Deutschland. Mein Ziel ist es, **Fullstack-Entwickler** im Bereich **Healthcare IT** zu werden (medizinische Software, **DICOM / PACS**, Klinik-IT-Support & Netzwerke).
-- **🇺🇦 / 🇷🇺:** Привіт / Привет! Я **Андрей** (19), студент-разработчик в Германии. Двигаюсь к тому, чтобы стать **Fullstack-инженером** и развиваться в **медицинском IT** (мед. софт, **DICOM / PACS**, поддержка клиник и сети).
-
 ---
 
 ### 🛠️ Tech Stack
@@ -61,5 +58,10 @@
 
 ### 🎸 Beyond Code
 
+<p align="left">
+  <img src="https://img.shields.io/badge/ДДТ-FOREVER!-E63946?style=for-the-badge&logo=rock&logoColor=white" alt="ДДТ FOREVER"/>
+</p>
+
 - Big fan of **rock music** — **ДДТ FOREVER!** 🤘 (though honestly, I enjoy all kinds of music).
 - Personal website & email contact coming soon — for now, feel free to reach out on **Telegram**!
+
