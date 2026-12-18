@@ -58,10 +58,13 @@
 
 ### 🎸 Beyond Code
 
-<p align="left">
-  <img src="https://img.shields.io/badge/ДДТ-FOREVER!-E63946?style=for-the-badge&logo=rock&logoColor=white" alt="ДДТ FOREVER"/>
+<p align="center">
+  <img src="./ddt-logo.png" alt="ДДТ" width="140"/>
+  <br/>
+  <b>🔥 ДДТ FOREVER! 🤘</b>
 </p>
 
-- Big fan of **rock music** — **ДДТ FOREVER!** 🤘 (though honestly, I enjoy all kinds of music).
+- Big fan of **rock music** (though honestly, I enjoy all kinds of music).
 - Personal website & email contact coming soon — for now, feel free to reach out on **Telegram**!
+
 
