@@ -59,7 +59,7 @@
 ### 🎸 Beyond Code
 
 <p align="center">
-  <img src="./ddt-logo.png" alt="ДДТ" width="140"/>
+  <img src="https://papik.pro/grafic/uploads/posts/2023-04/1681560093_papik-pro-p-logotip-ddt-vektor-12.jpg" alt="ДДТ" width="140"/>
   <br/>
   <b>🔥 ДДТ FOREVER! 🤘</b>
 </p>
