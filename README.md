@@ -13,7 +13,7 @@
 
 ### 👋 About Me
 
-- **🇬🇧 EN:** I'm **Andrii**, a 19-year-old student developer based in Germany. Growing into a **Fullstack Engineer** with a strong interest in **Healthcare IT** — medical software, **DICOM / PACS**, clinical IT support, and networking.
+- **🇬🇧 EN:** I'm **Andrii**, a 19-year-old student developer based in Germany. Growing into a **Fullstack Engineer** with a strong interest in **Healthcare IT** — medical software,, clinical IT support, and networking.
 ---
 
 ### 🛠️ Tech Stack
